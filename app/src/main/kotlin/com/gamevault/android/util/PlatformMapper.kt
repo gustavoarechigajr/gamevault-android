@@ -9,6 +9,7 @@ import com.gamevault.android.R
 object PlatformMapper {
     private val map = mapOf(
         "switch"      to "switch",
+        "switch2"     to "switch2",
         "ps2"         to "ps2",
         "ps3"         to "ps3",
         "psx"         to "psx",
@@ -68,6 +69,7 @@ object PlatformMapper {
         "sms"              -> R.drawable.ic_platform_sms
         "gamegear"         -> R.drawable.ic_platform_gamegear
         "switch"           -> R.drawable.ic_platform_switch
+        "switch2"          -> R.drawable.ic_platform_switch2
         "atari2600"        -> R.drawable.ic_platform_atari2600
         "atari7800"        -> R.drawable.ic_platform_atari7800
         "jag"              -> R.drawable.ic_platform_jag

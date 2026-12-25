@@ -29,7 +29,10 @@ class LoginViewModel : ViewModel() {
     private val _state = MutableStateFlow(LoginState())
     val state = _state.asStateFlow()
 
-    fun onServerUrlChange(v: String) = _state.update { it.copy(serverUrl = v, error = "") }
+    fun onServerUrlChange(v: String) {
+        ApiClient.invalidateUrlCache()
+        _state.update { it.copy(serverUrl = v, error = "") }
+    }
     fun onUsernameChange(v: String)  = _state.update { it.copy(username = v, error = "") }
     fun onPasswordChange(v: String)  = _state.update { it.copy(password = v, error = "") }
     fun onRememberMeChange(v: Boolean) = _state.update { it.copy(rememberMe = v) }

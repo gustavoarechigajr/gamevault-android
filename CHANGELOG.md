@@ -4,6 +4,14 @@ All notable changes to GameVault Android will be documented here.
 
 ## [Unreleased]
 
+## [0.3.6] - 2026-12-24
+
+### Added
+- **Nintendo Switch 2 support** — Switch 2 now has its own icon; downloaded games sort into the `switch2/` folder, which "create folders" now also makes
+
+### Fixed
+- **Old server address kept after editing the URL at login** — changing the server URL on the login screen now clears the cached address
+
 ## [0.3.5] - 2026-05-15
 
 ### Added
